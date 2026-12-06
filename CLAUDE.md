@@ -55,6 +55,7 @@ Repo `gravitymega/coachyass` : plusieurs sites statiques déployés séparément
 | Courriels : bug Resend, suspension, migration Brevo | `docs/contexte/courriels-resend-brevo.md` |
 | Billet Zeffy Gravity Prep (historique : Zeffy retiré le 25 nov. 2026) | `docs/contexte/zeffy-gravity-prep.md` |
 | API Meta / Instagram | `docs/contexte/meta-instagram.md` |
+| Heures de publication Instagram (soir 19 h – 21 h, script d'analyse `scripts/instagram-heures.mjs`) | `docs/contexte/instagram-heures-publication.md` |
 | Boutique Gravity Basketball | `docs/contexte/boutique.md` |
 | Ligue 3x3 du dimanche 14-15 ans (hiver 2027, page, affiche, kit marketing) | `docs/contexte/ligue-3x3-dimanche.md` |
 | **Historique de toutes les discussions Claude** (août → nov. 2026, points ouverts) | `docs/contexte/historique-discussions.md` |
