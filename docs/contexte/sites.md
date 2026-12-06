@@ -53,3 +53,9 @@ Demande : « fais le tour de mes sites Gravity Basketball, modernise le design, 
 - Le flux Instagram du Dashboard (`instagram?action=feed`) ne marche pas : `META_PAGE_ACCESS_TOKEN` manque dans les variables Netlify de `gravity-admin-dashboard`.
 - Ajout : section « Porte les couleurs Gravity » sur l'accueil (`#merch`), avec les 4 visuels de la boutique, liens vers `boutique.html`.
 - Environnement cloud `coachyass` créé pour ce dépôt (Supabase + gravity-admin-dashboard.netlify.app autorisés).
+
+## Cartes cadeaux Ligue Maison U10 (6 déc. 2026)
+
+- `gravity-basketball-mtl/ligue-maison-cadeau.html` : cartes cadeaux imprimables pour la Ligue Maison (9-10 ans, samedis 9h-11h, 10 semaines, Dorval-Lachine). Papier carton Lettre 8,5 x 11 portrait, **2 cartes de 8,5 x 5,5 par feuille** à couper sur le pointillé. Fond clair (économie d'encre, pas de bord blanc gênant). Champs « Pour » / « De la part de » à taper à l'écran ou à écrire à la main, lignes « Petit mot », choix du nombre de feuilles.
+- PDF prêt à imprimer (champs vides) : `gravity-basketball-mtl/documents/cartes-cadeaux-ligue-maison-u10.pdf`. Pas de date de début sur la carte (aucune date fixée sur le site).
+- Même mention que le certificat 3x3 : pas de valeur monétaire, accompagne une inscription déjà payée.

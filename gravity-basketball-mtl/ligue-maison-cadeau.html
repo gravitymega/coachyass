@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cartes cadeaux Ligue Maison U10 | Gravity Basketball</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Cartes cadeaux imprimables, Ligue Maison U10 (9-10 ans).
+     Papier carton Lettre 8,5 x 11 portrait : 2 cartes de 8,5 x 5,5 par feuille, à couper sur le pointillé.
+     Fond clair : économise l'encre et ne laisse pas de bord blanc gênant (les imprimantes maison
+     n'impriment pas jusqu'au bord). Les noms se tapent à l'écran (clic sur la ligne) ou s'écrivent à la main. */
+  @page { size: letter portrait; margin: 0; }
+  :root { --ink:#17131f; --orange:#e8672e; --orange-d:#c9521f; --magenta:#d81e5b; --muted:#5d566b; --cream:#fffaf4; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #2a2536; }
+  body { font-family: "Inter", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .controls { max-width: 8.5in; margin: 0 auto; padding: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; color: #eee; font-size: 14px; }
+  .controls button { font: inherit; font-weight: 700; padding: 9px 18px; border-radius: 999px; border: 0; background: var(--orange); color: #fff; cursor: pointer; }
+  .controls label { display: flex; gap: 8px; align-items: center; }
+  .controls input { width: 64px; font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid #555; background: #17141d; color: #fff; }
+  .sheet { width: 8.5in; height: 11in; margin: 0 auto 24px; background: #fff; display: flex; flex-direction: column; page-break-after: always; break-after: page; position: relative; }
+  .sheet:last-child { page-break-after: auto; break-after: auto; }
+  .cut { position: absolute; left: 0; right: 0; top: 5.5in; border-top: 1.5px dashed #b8b2c4; }
+  .cut::after { content: "✂  couper ici"; position: absolute; left: .35in; top: -8px; font-size: 8pt; color: #9a93a8; background: #fff; padding: 0 6px; }
+  .card { height: 5.5in; padding: .42in .5in; position: relative; overflow: hidden; display: flex; flex-direction: column; background:
+      radial-gradient(circle at 100% 0%, rgba(216,30,91,.16), transparent 38%),
+      radial-gradient(circle at 0% 100%, rgba(232,103,46,.18), transparent 40%),
+      var(--cream); }
+  .frame { position: absolute; inset: .22in; border: 2px solid var(--orange); border-radius: 18px; pointer-events: none; }
+  .frame::before { content: ""; position: absolute; inset: 5px; border: 1px solid rgba(216,30,91,.35); border-radius: 13px; }
+  .top { display: flex; justify-content: space-between; align-items: center; position: relative; }
+  .top img { height: .78in; }
+  .badge { font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: 10.5pt; color: #fff;
+           background: linear-gradient(135deg, var(--orange), var(--magenta)); padding: 6px 14px; border-radius: 999px; }
+  h1 { font-family: "Oswald", sans-serif; text-transform: uppercase; font-size: 31pt; line-height: .98; margin: .14in 0 .05in;
+       background: linear-gradient(135deg, var(--orange-d), var(--magenta)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { font-size: 11.5pt; margin: 0 0 .16in; color: var(--muted); }
+  .who { display: grid; grid-template-columns: 1fr 1fr; gap: .4in; margin-bottom: .1in; }
+  .who > div { border-bottom: 2px solid var(--ink); padding-bottom: 3px; }
+  .who b { display: block; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .08em; font-size: 9.5pt; color: var(--orange-d); }
+  .who span { display: block; font-size: 17pt; font-weight: 700; min-height: 1.35em; outline: none; }
+  .who span:empty::before { content: "\200b"; }
+  @media screen { .who span { cursor: text; } .who span:empty { background: rgba(232,103,46,.07); } }
+  .mot { margin-top: .12in; }
+  .mot b { display: block; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .08em; font-size: 9.5pt; color: var(--orange-d); }
+  .mot i { display: block; height: .36in; border-bottom: 1px solid #b8b2c4; }
+  .details { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .18in; margin-top: auto; position: relative; }
+  .details div { border-left: 3px solid var(--orange); padding-left: 9px; }
+  .details b { display: block; font-family: "Oswald", sans-serif; text-transform: uppercase; font-size: 9pt; letter-spacing: .08em; color: var(--orange-d); }
+  .details span { font-size: 9.8pt; font-weight: 600; line-height: 1.3; }
+  .note { margin: .1in 0 0; font-size: 7.6pt; color: var(--muted); position: relative; }
+  @media print { html, body { background: #fff; } .controls { display: none; } .sheet { margin: 0; } .who span { background: none !important; } }
+  @media screen and (max-width: 840px) { .sheet { transform-origin: top left; transform: scale(calc(100vw / 816px)); margin: 0; } body { overflow-x: hidden; } }
+</style>
+</head>
+<body>
+<div class="controls">
+  <button type="button" onclick="window.print()">Imprimer</button>
+  <label>Nombre de feuilles <input id="sheets" type="number" min="1" max="20" value="1"></label>
+  <span>2 cartes par feuille. Clique sur une ligne pour taper un nom, ou laisse vide pour écrire à la main.</span>
+</div>
+<div id="sheets-out"></div>
+
+<template id="card-tpl">
+  <div class="card">
+    <div class="frame" aria-hidden="true"></div>
+    <div class="top">
+      <img src="assets/logo.png" alt="Gravity Basketball">
+      <span class="badge">Carte cadeau</span>
+    </div>
+    <h1>Une saison de Ligue Maison U10</h1>
+    <p class="sub">10 samedis de basket pour les 9-10 ans : dribble, passes, tir, jeu d'équipe et beaucoup de plaisir.</p>
+    <div class="who">
+      <div><b>Pour</b><span contenteditable="true" spellcheck="false"></span></div>
+      <div><b>De la part de</b><span contenteditable="true" spellcheck="false"></span></div>
+    </div>
+    <div class="mot"><b>Petit mot</b><i></i><i></i></div>
+    <div class="details">
+      <div><b>Quand</b><span>Samedis 9h-11h<br>10 semaines</span></div>
+      <div><b>Où</b><span>Secteur Dorval-Lachine<br>Mixte, 9-10 ans</span></div>
+      <div><b>Infos</b><span>gravity.osmm-mtl.site<br>@GravityBasketballMTL</span></div>
+    </div>
+    <p class="note">Place réservée par inscription en ligne. Cette carte n'a pas de valeur monétaire : elle accompagne une inscription déjà payée.</p>
+  </div>
+</template>
+
+<script>
+  var out = document.getElementById('sheets-out');
+  var tpl = document.getElementById('card-tpl');
+  var input = document.getElementById('sheets');
+  function render() {
+    var n = Math.max(1, Math.min(20, parseInt(input.value, 10) || 1));
+    // Garde les noms déjà tapés quand on change le nombre de feuilles.
+    var typed = Array.prototype.map.call(out.querySelectorAll('.who span'), function (s) { return s.textContent; });
+    out.innerHTML = '';
+    for (var i = 0; i < n; i++) {
+      var sheet = document.createElement('div');
+      sheet.className = 'sheet';
+      sheet.appendChild(tpl.content.cloneNode(true));
+      sheet.appendChild(tpl.content.cloneNode(true));
+      var cut = document.createElement('div');
+      cut.className = 'cut';
+      sheet.appendChild(cut);
+      out.appendChild(sheet);
+    }
+    out.querySelectorAll('.who span').forEach(function (s, i) { if (typed[i]) s.textContent = typed[i]; });
+  }
+  input.addEventListener('input', render);
+  render();
+</script>
+</body>
+</html>
