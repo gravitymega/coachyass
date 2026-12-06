@@ -59,6 +59,7 @@ Repo `gravitymega/coachyass` : plusieurs sites statiques déployés séparément
 | Boutique Gravity Basketball | `docs/contexte/boutique.md` |
 | Ligue 3x3 du dimanche 14-15 ans (hiver 2027, page, affiche, kit marketing) | `docs/contexte/ligue-3x3-dimanche.md` |
 | **Historique de toutes les discussions Claude** (août → nov. 2026, points ouverts) | `docs/contexte/historique-discussions.md` |
+| **Transfert vers le serveur** (tâches jusqu'au 6 déc., skills, connecteurs, accès ; base du zip envoyé au serveur) | `docs/transfert-serveur/` (lire `00-LISEZ-MOI.md`) |
 | Jeu « L'Usine magique de Hbibiti » (darija pour Ali et Asma, PR #98) | `docs/contexte/jeu-darija.md` |
 | Location de gymnases (EMSB, CSSDM, LBPSB : tarifs comparés, demande envoyée à la LBPSB) | `docs/contexte/location-gymnases.md` |
 | **Dr Ali** : le labo du Dr Harley dans le jeu de Hbibiti (plan, missions, une par jour) | `docs/contexte/dr-ali.md` |
