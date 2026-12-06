@@ -217,3 +217,8 @@ Demande : sons parfaits, synchronisés avec le tableau, sans bruit ni mot mal pr
 - Workflow des vidéos : job `voix` (24 parts, cache `op-voix-perso-v1-*` enregistré à chaque lancement, modèles en cache `hf-chatterbox-mtl-whisper-small-v1`), puis `render` télécharge les clips. Une part en échec ne bloque pas les vidéos (voix du site pour ces fiches).
 - **Échantillon** : l'extrait de 10 s du mémo vocal de l'utilisateur (Opus 24 kb/s, ~30 Ko) n'est **jamais dans le dépôt public**. Il est dans le secret GitHub `OP_VOIX_ECHANTILLON` (base64), que l'utilisateur doit créer (Settings → Secrets and variables → Actions). Sans ce secret, le job `voix` ne fait rien et les vidéos gardent la voix du site.
 - Changer de voix ou d'échantillon : remplacer le secret, puis passer `op-voix-perso-v1` à `v2` dans le workflow (sinon les anciens clips en cache sont gardés).
+
+## Accroches texte des reels (6 déc. 2026)
+
+- Le badge Instagram/Facebook « Belle plume » demande un reel avec du texte ajouté **dans l'application** (outil Aa) : le texte gravé dans nos MP4 et l'API de publication ne comptent pas.
+- `open-playbook/social/accroches.md` : une accroche anglaise (6 mots max) par jour du 6 déc. 2026 au 4 janv. 2027, alignée sur la fiche du robot, à coller à la main avec Aa.
