@@ -6,6 +6,17 @@ Un outil en ligne de commande qui clone **ta voix** à partir d'un enregistremen
 - Réservé à **ta propre voix**, ou à celle d'une personne qui a donné son accord. L'outil demande confirmation.
 - Les voix générées contiennent un filigrane inaudible qui indique qu'elles sont synthétiques (c'est ajouté par le modèle).
 
+## 0. Le plus rapide : Google Colab (gratuit, carte graphique de Google)
+
+Pas besoin d'installer quoi que ce soit, et c'est beaucoup plus rapide que sur un ordinateur sans carte graphique.
+
+1. Va sur [colab.research.google.com](https://colab.research.google.com) avec ton compte Google.
+2. **Fichier → Importer le notebook** et choisis `cloner-ma-voix-colab.ipynb` (ou onglet **GitHub**, coche « Inclure les dépôts privés », dépôt `gravitymega/coachyass`, fichier `voix-locale/cloner-ma-voix-colab.ipynb`).
+3. **Exécution → Modifier le type d'exécution → T4 GPU**.
+4. Lance les 5 cellules dans l'ordre : installer (la session redémarre une fois, c'est normal), envoyer ton mémo vocal, écrire le texte et cocher le consentement, générer, télécharger.
+
+Gratuit (quelques heures de GPU par jour). Tes fichiers sont effacés quand la session Colab se ferme.
+
 ## 1. Enregistrer ton échantillon
 
 - 20 secondes à 1 minute de toi qui parles **naturellement**, dans une pièce calme, micro proche, sans musique ni écho (pas à la piscine).
