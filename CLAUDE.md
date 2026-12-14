@@ -47,6 +47,7 @@ Repo `gravitymega/coachyass` : plusieurs sites statiques déployés séparément
 | Art craft : rendu rapide du short (WebCodecs, Mediabunny, ffmpeg en secours) | `docs/contexte/rendu-rapide.md` |
 | Art craft : Gardien de chaîne YouTube (corrections tous les 2 jours, page « Ma chaîne », KV `art-craft-chaine`) | `docs/contexte/gardien-chaine.md` |
 | Documentaire Gravity (script, rushes vidéo, voix off locale) | `docs/contexte/documentaire.md` |
+| **Atelier Colab** : gros calculs sur le GPU gratuit de Colab (voix, sous-titres, son, détourage), via `colab/travaux/` sur la branche `colab-travaux` | `docs/contexte/colab.md` |
 | Supabase (tables), Notion, gravity-mailer, FormSubmit | `docs/contexte/backends.md` |
 | Open Playbook (format des fiches, phases, choix techniques) | `docs/contexte/open-playbook.md` |
 | Liste des demandes du 31 août 2026 | `docs/contexte/historique-31-aout.md` |
