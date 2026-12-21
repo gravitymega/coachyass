@@ -1,5 +1,5 @@
 // Statistiques automatiques par numéro de joueur : logique pure, testable avec Node.
-// Utilisée par le module « Stats auto » (stats.js) et par le « Mode direct » (direct.js).
+// Utilisée par le module « Stats auto » (stats.js). Le « Mode direct » (direct.js) a été retiré le 20 déc. 2026 ; ses anciens fichiers .json s’importent toujours.
 
 // Types d'actions notées. pts = points marqués, shot = tir (et lequel), reb/ast… = colonne du tableau.
 export const EVENT_TYPES = {

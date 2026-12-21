@@ -12,20 +12,17 @@ command = "cd art-craft && npm install && npm run build"
 [assets]
 directory = "art-craft/dist"
 binding = "ASSETS"
-# Les fichiers existants sont servis directement ; /api/coach et /api/music, qui n'en sont pas, passent par le worker.
+# Les fichiers existants sont servis directement ; /api/coach, qui n'en est pas un, passe par le worker.
 
 # IA gratuite de secours (Workers AI, 10 000 neurones par jour inclus ; le plan gratuit ne facture rien).
 [ai]
 binding = "AI"
 
-# Gardien de chaîne YouTube : connexion, réglages et rapports (espace KV gratuit « art-craft-chaine »).
-[[kv_namespaces]]
-binding = "CHAINE"
-id = "cdfb0467de6140da969165932770a2ec"
-
-# Passage du Gardien tous les 2 jours à 12 h 23 UTC (8 h 23 à Montréal en été). Gratuit sur le plan Workers.
+# Gardien de chaîne YouTube (page « Ma chaîne », KV « art-craft-chaine », cron tous les 2 jours) :
+# retiré le 20 déc. 2026 avec la page. L'espace KV reste dans Cloudflare, rien n'est effacé.
+# « crons = [] » arrête aussi le passage programmé déjà enregistré dans Cloudflare.
 [triggers]
-crons = ["23 12 */2 * *"]
+crons = []
 
 # Aperçus de branche (commande « npx wrangler preview » lancée par Workers Builds sur les PR) :
 # le bloc doit exister, même vide. Les fichiers statiques restent ceux de [assets].

@@ -4,7 +4,7 @@
 // l'adresse du site (https://coachyass.moqtad6.workers.dev, et l'ancienne adresse Netlify si elle sert
 // encore) dans la console Google Cloud.
 export const GOOGLE_CLIENT_ID = '';
-// Identifiant lu ailleurs (variable GOOGLE_CLIENT_ID du Worker, via /api/chaine/status) si celui-ci est vide.
+// Identifiant donné par setGoogleClientId si celui-ci est vide (avant le 20 déc. 2026, la page « Ma chaîne » le lisait sur le Worker).
 let clientId = GOOGLE_CLIENT_ID;
 export function setGoogleClientId(id) { if (!GOOGLE_CLIENT_ID && id) clientId = id; }
 

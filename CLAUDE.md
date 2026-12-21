@@ -42,10 +42,10 @@ Repo `gravitymega/coachyass` : plusieurs sites statiques déployés séparément
 | Historique des sites, Talent Perlé (formulaire, Sheet), fin du Pickup | `docs/contexte/sites.md` |
 | Dashboard Talent Perlé (Supabase de Karim, étapes restantes) | `docs/contexte/talent-perle.md` |
 | Règle aucun frais, Gemini / Workers AI, YouTube, sans mot de passe | `docs/contexte/aucun-frais-ia-gratuites.md` |
-| **Art craft** (Highlight Agent, analyse tactique, stats auto, mode direct, radar terrain, hébergement Cloudflare) | `docs/contexte/art-craft.md` (gros fichier : chercher la section avec Grep) |
-| Art craft : module Vidéo IA (Hugging Face gratuit, Gemini) | `docs/contexte/video-ia.md` |
+| **Art craft** (7 outils depuis le 20 déc. 2026 : Highlights, analyse tactique, stats auto, éditeur, sous-titres, studio son, studio image ; hébergement Cloudflare) | `docs/contexte/art-craft.md` (gros fichier : chercher la section avec Grep) |
+| Art craft : module Vidéo IA (**retiré le 20 déc. 2026**, historique) | `docs/contexte/video-ia.md` |
 | Art craft : rendu rapide du short (WebCodecs, Mediabunny, ffmpeg en secours) | `docs/contexte/rendu-rapide.md` |
-| Art craft : Gardien de chaîne YouTube (corrections tous les 2 jours, page « Ma chaîne », KV `art-craft-chaine`) | `docs/contexte/gardien-chaine.md` |
+| Art craft : Gardien de chaîne YouTube (**retiré le 20 déc. 2026**, historique) | `docs/contexte/gardien-chaine.md` |
 | Documentaire Gravity (script, rushes vidéo, voix off locale) | `docs/contexte/documentaire.md` |
 | Supabase (tables), Notion, gravity-mailer, FormSubmit | `docs/contexte/backends.md` |
 | Open Playbook (format des fiches, phases, choix techniques) | `docs/contexte/open-playbook.md` |

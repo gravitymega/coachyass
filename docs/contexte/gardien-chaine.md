@@ -1,5 +1,7 @@
 # Art craft : Gardien de chaîne YouTube
 
+> **Retiré le 20 décembre 2026** à la demande de l'utilisateur (ménage des outils inutilisés d'Art craft). Le code n'est plus dans `main` ; il reste dans l'historique git (commit `ca82c61` et avant). Ne pas le remettre sans sa demande.
+
 **Gardien de chaîne YouTube (26 octobre 2026, demande « chaque deux jours tu vérifies les noms, descriptions, hashtags et la miniature de brand » ; choix de l'utilisateur : « corriger seul + rapport » et miniatures « signaler + préparer »)**. Claude n'a aucun connecteur YouTube : c'est le Worker Cloudflare `coachyass` qui fait le travail, gratuitement.
 
 - **Tâche planifiée** : `[triggers] crons = ["23 12 */2 * *"]` (wrangler.toml racine, tous les 2 jours vers 8 h à Montréal) → `scheduled` de `art-craft/worker/index.ts` → `runAudit` (`art-craft/worker/chaine.ts`). Stockage : espace KV **`art-craft-chaine`** (id `cdfb0467de6140da969165932770a2ec`, créé par Claude avec le connecteur Cloudflare, liaison `CHAINE`) : `auth` (jeton de renouvellement Google, jamais renvoyé au navigateur), `config`, `report`, `thumbs`, `ignored`.

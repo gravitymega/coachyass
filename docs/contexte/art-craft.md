@@ -1,3 +1,7 @@
+## Ménage du 20 décembre 2026 : 7 outils gardés
+
+Demande de l'utilisateur (« enlever les outils qu'on n'utilise pas ») : **retirés** Radar terrain, Mode direct, Vidéo IA, Studio beat, Studio voix et Ma chaîne (+ Gardien de chaîne YouTube et son cron, `/api/music`, `/api/video`, `/api/chaine/*`). **Gardés** : Highlights, Analyse tactique, Stats auto, Éditeur, Sous-titres, Studio son, Studio image (+ Retouche photo). Le Worker ne sert plus que `/api/coach`. Les voix Piper restent (utilisées par l'Analyse tactique). Stats auto sait toujours lire les anciens fichiers `.json` du Mode direct. L'espace KV `art-craft-chaine` reste dans Cloudflare (rien d'effacé). Code retiré retrouvable dans l'historique git (commit `ca82c61` et avant). Les sections plus bas sur ces outils sont de l'historique.
+
 ## Art craft (19 octobre 2026)
 
 Projet de l'utilisateur : « Art craft », une future application de montage vidéo / studio son / studio image, **pour Gravity au départ**. Construite par étapes ; la V1 est le **Highlight Agent** (`art-craft/`) : on dépose la vidéo d'une game entière, l'agent repère les temps forts et sort un highlight vertical (9:16) de **20 s à 3 min** (menu « Durée du highlight » : 20 s, 30 s, 45 s, 1 min par défaut, 1 min 30, 2 min, 2 min 30, 3 min ; élargi le 19 octobre 2026 à la demande de l'utilisateur). Jusqu'à 80 moments forts sont repérés au son, et le nombre vérifié au filet grandit avec la durée visée (`checkedFor`, de 30 à 80).
