@@ -1,5 +1,7 @@
 ## Art craft : module « Vidéo IA » (24-26 octobre 2026)
 
+> **Retiré le 20 décembre 2026** à la demande de l'utilisateur (ménage des outils inutilisés d'Art craft). Le code n'est plus dans `main` ; il reste dans l'historique git (commit `ca82c61` et avant). Ne pas le remettre sans sa demande.
+
 Onglet « Vidéo IA » (`art-craft/video-ia.html` + `video-ia.js`) : tu décris une scène en français, et un clip de 1 à 5 s est généré gratuitement, en vertical 9:16 (par défaut) ou en horizontal 16:9.
 
 - **Étape 1, le prompt** : `POST /api/video { action: "prompt" }`. Gemini (plan gratuit, `GEMINI_API_KEY`) écrit un prompt anglais de 60 à 120 mots au style Gravity (noir et orange, éclairage de salle, cinématographique), sans texte ni logo à l'écran, avec un titre court pour le nom du fichier. Sans Gemini, ou s'il refuse, on utilise un prompt simple (la description + le style), et c'est le Space qui l'améliore lui-même (`enhance`). Le prompt reste modifiable avant de lancer.
